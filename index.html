@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sprechkarten</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#reader">До тексту картки</a>
+  <header class="top">
+    <div>
+      <p class="mark">Sprechkarten</p>
+      <h1 id="title">Картки</h1>
+    </div>
+    <a id="source" class="source" hidden>PDF джерела</a>
+  </header>
+  <nav id="sections" class="sections" aria-label="Розділи"></nav>
+  <div class="toolbar">
+    <div>
+      <div id="versions" class="versions" role="tablist" aria-label="Версія озвучки"></div>
+      <p id="version-note" class="note"></p>
+    </div>
+    <div class="toolbar-actions">
+      <button id="from-start" type="button">Слухати з початку</button>
+      <button id="download-all" type="button">Усі аудіо розділу</button>
+    </div>
+  </div>
+  <div class="workspace">
+    <ol id="tracks" class="tracks"></ol>
+    <article id="reader" class="reader" aria-live="polite"></article>
+  </div>
+  <footer class="player">
+    <div class="player-row">
+      <button id="prev" type="button">Назад</button>
+      <button id="next" type="button">Далі</button>
+      <p id="now">Оберіть картку</p>
+      <a id="download-one" class="get" hidden>Ця доріжка</a>
+    </div>
+    <audio id="audio" controls preload="none"></audio>
+    <p id="status" class="status" role="status"></p>
+  </footer>
+  <noscript>Щоб слухати картки, увімкніть JavaScript і відкрийте теку через локальний сервер.</noscript>
+  <script type="module" src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,878 @@
+{
+  "sections": [
+    {
+      "id": "001-hueftmuskeln",
+      "number": "001",
+      "title": "М’язи стегна",
+      "source": "001-hueftmuskeln/quelle/Lernkarten_Hueftmuskeln_erweitert.pdf",
+      "versions": [
+        {
+          "id": "попередня",
+          "label": "Попередня",
+          "note": "Українською, з короткими німецькими фразами",
+          "tracks": [
+            {
+              "id": "01_iliopsoas",
+              "heading": "Клубово-поперековий, згинач стегна.",
+              "paragraphs": [
+                "Перший м’яз. Клубово-поперековий, згинач стегна.",
+                "Musculus iliopsoas. Der Hüftbeuger.",
+                "Початок. Клубова частина йде з клубової ямки. Поперекова частина, великий поперековий м’яз, іде від дванадцятого грудного хребця до п’ятого поперекового.",
+                "Ursprung: Fossa iliaca, und vom zwölften Brustwirbel bis zum fünften Lendenwirbel. Das ist der Musculus psoas major.",
+                "Прикріплення. Обидві частини кріпляться до малого вертлюга.",
+                "Ansatz: Trochanter minor.",
+                "Функція. Згинає стегно в кульшовому суглобі і допомагає повороту назовні.",
+                "Funktion: Flexion der Hüfte. Er unterstützt die Außenrotation.",
+                "Іннервація. Клубовий м’яз отримує стегновий нерв. Великий поперековий отримує прямі гілки від першого до третього поперекових корінців.",
+                "Innervation: Nervus femoralis für den Musculus iliacus. Direkte Äste von L eins bis L drei für den Musculus psoas major.",
+                "На картці їх показано разом, на спільному малюнку глибоких згиначів стегна."
+              ],
+              "audio": "001-hueftmuskeln/попередня/01_iliopsoas.mp3"
+            },
+            {
+              "id": "02_iliacus",
+              "heading": "Клубовий м’яз.",
+              "paragraphs": [
+                "Другий м’яз. Клубовий м’яз.",
+                "Musculus iliacus. Der Darmbeinmuskel.",
+                "Початок. Він починається в клубовій ямці.",
+                "Ursprung: Fossa iliaca.",
+                "Прикріплення. Кріпиться до малого вертлюга.",
+                "Ansatz: Trochanter minor.",
+                "Функція. Згинає стегно і трохи допомагає повороту назовні.",
+                "Funktion: Flexion der Hüfte. Er unterstützt die Außenrotation.",
+                "Іннервація. Стегновий нерв, корінці від другого до четвертого поперекового.",
+                "Innervation: Nervus femoralis, von L zwei bis L vier.",
+                "На картці він на тому самому спільному малюнку глибоких згиначів стегна."
+              ],
+              "audio": "001-hueftmuskeln/попередня/02_iliacus.mp3"
+            },
+            {
+              "id": "03_psoas_major",
+              "heading": "Великий поперековий м’яз.",
+              "paragraphs": [
+                "Третій м’яз. Великий поперековий м’яз.",
+                "Musculus psoas major. Der große Lendenmuskel.",
+                "Початок. Від тіл хребців і міжхребцевих дисків, з дванадцятого грудного до п’ятого поперекового. І ще від поперечних відростків, з першого по п’ятий поперековий.",
+                "Ursprung: Wirbelkörper und Bandscheiben vom zwölften Brustwirbel bis zum fünften Lendenwirbel. Dazu die Querfortsätze von L eins bis L fünf.",
+                "Прикріплення. Теж до малого вертлюга.",
+                "Ansatz: Trochanter minor.",
+                "Функція. Згинає стегно. Якщо працює лише один бік, нахиляє поперековий відділ хребта в цей бік.",
+                "Funktion: Hüftflexion. Bei einseitiger Kontraktion beugt er die Lendenwirbelsäule zur Seite.",
+                "Іннервація. Прямі гілки поперекового сплетення, від першого до третього поперекового.",
+                "Innervation: direkte Äste des Plexus lumbalis, von L eins bis L drei.",
+                "І цей м’яз є на спільному малюнку глибоких згиначів стегна."
+              ],
+              "audio": "001-hueftmuskeln/попередня/03_psoas_major.mp3"
+            },
+            {
+              "id": "04_psoas_minor",
+              "heading": "Малий поперековий м’яз.",
+              "paragraphs": [
+                "Четвертий м’яз. Малий поперековий м’яз.",
+                "Musculus psoas minor. Der kleine Lendenmuskel.",
+                "Початок. Від тіл дванадцятого грудного і першого поперекового хребців, і від диска між ними.",
+                "Ursprung: die Wirbelkörper vom zwölften Brustwirbel und vom ersten Lendenwirbel, und die Bandscheibe dazwischen.",
+                "Прикріплення. До клубово-лобкового підвищення і до клубової фасції.",
+                "Ansatz: Eminentia iliopubica und die Fascia iliaca.",
+                "Функція. Слабко згинає тулуб і натягує клубову фасцію. На кульшовий суглоб він прямо не діє.",
+                "Funktion: eine schwache Rumpfflexion. Er spannt die Fascia iliaca. Er ist kein direkter Hüftmuskel.",
+                "Іннервація. Перший поперековий спинномозковий нерв.",
+                "Innervation: Nervus spinalis L eins."
+              ],
+              "audio": "001-hueftmuskeln/попередня/04_psoas_minor.mp3"
+            },
+            {
+              "id": "05_sartorius",
+              "heading": "Кравецький м’яз.",
+              "paragraphs": [
+                "П’ятий м’яз. Кравецький м’яз.",
+                "Musculus sartorius. Der Schneidermuskel.",
+                "Початок. Від передньої верхньої клубової ості.",
+                "Ursprung: Spina iliaca anterior superior.",
+                "Прикріплення. До поверхневої гусячої лапки, на медіальній великогомілковій кістці.",
+                "Ansatz: Pes anserinus superficialis, an der medialen Tibia.",
+                "Функція. У кульшовому суглобі згинає стегно, відводить його і повертає назовні. У колінному згинає гомілку і повертає її досередини.",
+                "Funktion: In der Hüfte Flexion, Abduktion und Außenrotation. Im Knie Flexion und Innenrotation.",
+                "Іннервація. Стегновий нерв, другий і третій поперекові корінці.",
+                "Innervation: Nervus femoralis, L zwei und L drei."
+              ],
+              "audio": "001-hueftmuskeln/попередня/05_sartorius.mp3"
+            },
+            {
+              "id": "06_tensor_fasciae_latae",
+              "heading": "Напружувач широкої фасції.",
+              "paragraphs": [
+                "Шостий м’яз. Напружувач широкої фасції.",
+                "Musculus tensor fasciae latae. Der Schenkelbindenspanner.",
+                "Початок. Від передньої верхньої клубової ості і від передньої частини клубового гребеня.",
+                "Ursprung: die Spina iliaca anterior superior und der vordere Teil der Crista iliaca.",
+                "Прикріплення. Через клубово-великогомілковий тракт, аж до горбка Жерді.",
+                "Ansatz: über den Tractus iliotibialis bis zum Tuberculum Gerdy.",
+                "Функція. Згинає стегно, відводить його і повертає досередини. Водночас стабілізує колінний суглоб.",
+                "Funktion: Hüftflexion, Abduktion und Innenrotation. Er stabilisiert das Kniegelenk.",
+                "Іннервація. Верхній сідничний нерв, від четвертого поперекового до першого крижового.",
+                "Innervation: Nervus gluteus superior, von L vier bis S eins."
+              ],
+              "audio": "001-hueftmuskeln/попередня/06_tensor_fasciae_latae.mp3"
+            },
+            {
+              "id": "07_rectus_femoris",
+              "heading": "Прямий м’яз стегна.",
+              "paragraphs": [
+                "Сьомий м’яз. Прямий м’яз стегна.",
+                "Musculus rectus femoris. Der gerade Oberschenkelmuskel.",
+                "Початок. Від передньої нижньої клубової ості і від верхнього краю кульшової западини.",
+                "Ursprung: Spina iliaca anterior inferior und der obere Pfannenrand.",
+                "Прикріплення. Через надколінок і зв’язку надколінка, до горбистості великогомілкової кістки.",
+                "Ansatz: über die Patella und das Ligamentum patellae zur Tuberositas tibiae.",
+                "Функція. У кульшовому суглобі згинає стегно. У колінному розгинає гомілку.",
+                "Funktion: Flexion in der Hüfte. Extension im Knie.",
+                "Іннервація. Стегновий нерв, від другого до четвертого поперекового.",
+                "Innervation: Nervus femoralis, von L zwei bis L vier."
+              ],
+              "audio": "001-hueftmuskeln/попередня/07_rectus_femoris.mp3"
+            },
+            {
+              "id": "08_vastus_medialis",
+              "heading": "Внутрішній широкий м’яз стегна.",
+              "paragraphs": [
+                "Восьмий м’яз. Внутрішній широкий м’яз стегна.",
+                "Musculus vastus medialis. Der innere breite Oberschenkelmuskel.",
+                "Початок. Від медіальної губи шорсткої лінії і від міжвертлюгової лінії.",
+                "Ursprung: das Labium mediale der Linea aspera und die Linea intertrochanterica.",
+                "Прикріплення. До надколінка, а далі через зв’язку надколінка до горбистості великогомілкової кістки.",
+                "Ansatz: die Patella, und über das Ligamentum patellae zur Tuberositas tibiae.",
+                "Функція. Розгинає коліно і тримає надколінок із внутрішнього боку. Стегно в кульшовому суглобі він не згинає.",
+                "Funktion: Extension im Knie. Er stabilisiert die Patella nach medial. Keine Hüftflexion.",
+                "Іннервація. Стегновий нерв, від другого до четвертого поперекового.",
+                "Innervation: Nervus femoralis, von L zwei bis L vier."
+              ],
+              "audio": "001-hueftmuskeln/попередня/08_vastus_medialis.mp3"
+            },
+            {
+              "id": "09_vastus_lateralis",
+              "heading": "Зовнішній широкий м’яз стегна.",
+              "paragraphs": [
+                "Дев’ятий м’яз. Зовнішній широкий м’яз стегна.",
+                "Musculus vastus lateralis. Der äußere breite Oberschenkelmuskel.",
+                "Початок. Від великого вертлюга і від латеральної губи шорсткої лінії.",
+                "Ursprung: Trochanter major und das Labium laterale der Linea aspera.",
+                "Прикріплення. До надколінка, а далі через зв’язку надколінка до горбистості великогомілкової кістки.",
+                "Ansatz: die Patella, und über das Ligamentum patellae zur Tuberositas tibiae.",
+                "Функція. Розгинає коліно. Кульшовий суглоб він не згинає.",
+                "Funktion: Extension im Knie. Keine Hüftflexion.",
+                "Іннервація. Стегновий нерв, від другого до четвертого поперекового.",
+                "Innervation: Nervus femoralis, von L zwei bis L vier."
+              ],
+              "audio": "001-hueftmuskeln/попередня/09_vastus_lateralis.mp3"
+            },
+            {
+              "id": "10_vastus_intermedius",
+              "heading": "Проміжний широкий м’яз стегна.",
+              "paragraphs": [
+                "Десятий м’яз. Проміжний широкий м’яз стегна.",
+                "Musculus vastus intermedius. Der mittlere breite Oberschenkelmuskel.",
+                "Початок. Від передньої та бічної поверхні тіла стегнової кістки.",
+                "Ursprung: die vordere und laterale Fläche des Femurschafts.",
+                "Прикріплення. До надколінка, а далі через зв’язку надколінка до горбистості великогомілкової кістки.",
+                "Ansatz: die Patella, und über das Ligamentum patellae zur Tuberositas tibiae.",
+                "Функція. Розгинає коліно. Кульшовий суглоб він не згинає.",
+                "Funktion: Extension im Knie. Keine Hüftflexion.",
+                "Іннервація. Стегновий нерв, від другого до четвертого поперекового.",
+                "Innervation: Nervus femoralis, von L zwei bis L vier."
+              ],
+              "audio": "001-hueftmuskeln/попередня/10_vastus_intermedius.mp3"
+            },
+            {
+              "id": "11_gluteus_medius",
+              "heading": "Середній сідничний м’яз.",
+              "paragraphs": [
+                "Одинадцятий м’яз. Середній сідничний м’яз.",
+                "Musculus gluteus medius. Der mittlere Gesäßmuskel.",
+                "Початок. Від сідничної поверхні клубової кістки, між передньою і задньою сідничними лініями.",
+                "Ursprung: die Facies glutea, zwischen Linea glutea anterior und Linea glutea posterior.",
+                "Прикріплення. До бічної поверхні великого вертлюга.",
+                "Ansatz: die laterale Fläche des Trochanter major.",
+                "Функція. Відводить стегно і стабілізує таз. Передні волокна згинають стегно і повертають його досередини. Задні розгинають і повертають назовні.",
+                "Funktion: Abduktion und Stabilisierung des Beckens. Vorne Flexion und Innenrotation. Hinten Extension und Außenrotation.",
+                "Іннервація. Верхній сідничний нерв, від четвертого поперекового до першого крижового.",
+                "Innervation: Nervus gluteus superior, von L vier bis S eins."
+              ],
+              "audio": "001-hueftmuskeln/попередня/11_gluteus_medius.mp3"
+            },
+            {
+              "id": "12_biceps_femoris",
+              "heading": "Двоголовий м’яз стегна.",
+              "paragraphs": [
+                "Дванадцятий м’яз. Двоголовий м’яз стегна.",
+                "Musculus biceps femoris. Der zweiköpfige Oberschenkelmuskel.",
+                "Початок. Довга голівка від сідничного горба. Коротка голівка від латеральної губи шорсткої лінії.",
+                "Ursprung: Caput longum am Tuber ischiadicum. Caput breve am Labium laterale der Linea aspera.",
+                "Прикріплення. До головки малогомілкової кістки.",
+                "Ansatz: Caput fibulae.",
+                "Функція. Кульшовий суглоб розгинає лише довга голівка. У коліні м’яз згинає гомілку, а коли коліно зігнуте, повертає її назовні.",
+                "Funktion: Extension in der Hüfte, nur das lange Caput. Im Knie Flexion, und Außenrotation bei gebeugtem Knie.",
+                "Іннервація. Сідничний нерв. Довга голівка від великогомілкової частини, коротка від малогомілкової. Корінці від п’ятого поперекового до другого крижового.",
+                "Innervation: Nervus ischiadicus. Der tibiale Anteil für das lange Caput, der fibulare Anteil für das kurze Caput, von L fünf bis S zwei.",
+                "На схемі вигляд ззаду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/12_biceps_femoris.mp3"
+            },
+            {
+              "id": "13_semitendinosus",
+              "heading": "Півсухожилковий м’яз.",
+              "paragraphs": [
+                "Тринадцятий м’яз. Півсухожилковий м’яз.",
+                "Musculus semitendinosus. Der Halbsehnenmuskel.",
+                "Початок. Від сідничного горба.",
+                "Ursprung: Tuber ischiadicum.",
+                "Прикріплення. До поверхневої гусячої лапки, на медіальній великогомілковій кістці.",
+                "Ansatz: Pes anserinus superficialis, an der medialen Tibia.",
+                "Функція. Розгинає стегно в кульшовому суглобі. У коліні згинає гомілку, а коли коліно зігнуте, повертає її досередини.",
+                "Funktion: Extension in der Hüfte. Im Knie Flexion und Innenrotation bei gebeugtem Knie.",
+                "Іннервація. Великогомілкова частина сідничного нерва, від п’ятого поперекового до другого крижового.",
+                "Innervation: der tibiale Anteil des Nervus ischiadicus, von L fünf bis S zwei.",
+                "На схемі вигляд ззаду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/13_semitendinosus.mp3"
+            },
+            {
+              "id": "14_semimembranosus",
+              "heading": "Півперетинчастий м’яз.",
+              "paragraphs": [
+                "Чотирнадцятий м’яз. Півперетинчастий м’яз.",
+                "Musculus semimembranosus. Der Plattsehnenmuskel.",
+                "Початок. Від сідничного горба.",
+                "Ursprung: Tuber ischiadicum.",
+                "Прикріплення. До медіального виростка великогомілкової кістки, ззаду.",
+                "Ansatz: Condylus medialis tibiae, dorsal.",
+                "Функція. Розгинає стегно. У коліні згинає гомілку, а коли коліно зігнуте, повертає її досередини.",
+                "Funktion: Extension in der Hüfte. Im Knie Flexion und Innenrotation bei gebeugtem Knie.",
+                "Іннервація. Великогомілкова частина сідничного нерва, від п’ятого поперекового до другого крижового.",
+                "Innervation: der tibiale Anteil des Nervus ischiadicus, von L fünf bis S zwei.",
+                "На схемі вигляд ззаду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/14_semimembranosus.mp3"
+            },
+            {
+              "id": "15_gluteus_maximus",
+              "heading": "Великий сідничний м’яз.",
+              "paragraphs": [
+                "П’ятнадцятий м’яз. Великий сідничний м’яз.",
+                "Musculus gluteus maximus. Der große Gesäßmuskel.",
+                "Початок. Від клубової кістки позаду задньої сідничної лінії, від крижів, від куприка і від крижово-горбової зв’язки.",
+                "Ursprung: Os ilium dorsal der Linea glutea posterior, Os sacrum, Os coccygis und das Ligamentum sacrotuberale.",
+                "Прикріплення. До клубово-великогомілкового тракту і до сідничної горбистості.",
+                "Ansatz: Tractus iliotibialis und Tuberositas glutea.",
+                "Функція. Розгинає стегно і повертає його назовні. Верхні волокна відводять, нижні приводять.",
+                "Funktion: Extension und Außenrotation. Die oberen Fasern machen Abduktion, die unteren Adduktion.",
+                "Іннервація. Нижній сідничний нерв, від п’ятого поперекового до другого крижового.",
+                "Innervation: Nervus gluteus inferior, von L fünf bis S zwei.",
+                "На схемі вигляд ззаду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/15_gluteus_maximus.mp3"
+            },
+            {
+              "id": "16_gluteus_minimus",
+              "heading": "Малий сідничний м’яз.",
+              "paragraphs": [
+                "Шістнадцятий м’яз. Малий сідничний м’яз.",
+                "Musculus gluteus minimus. Der kleine Gesäßmuskel.",
+                "Початок. Від сідничної поверхні, між передньою і нижньою сідничними лініями.",
+                "Ursprung: die Facies glutea, zwischen Linea glutea anterior und Linea glutea inferior.",
+                "Прикріплення. До передньої поверхні великого вертлюга.",
+                "Ansatz: die Vorderfläche des Trochanter major.",
+                "Функція. Відводить стегно, повертає його досередини і стабілізує таз.",
+                "Funktion: Abduktion und Innenrotation. Er stabilisiert das Becken.",
+                "Іннервація. Верхній сідничний нерв, від четвертого поперекового до першого крижового.",
+                "Innervation: Nervus gluteus superior, von L vier bis S eins.",
+                "На схемі бокове положення. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/16_gluteus_minimus.mp3"
+            },
+            {
+              "id": "17_pectineus",
+              "heading": "Гребінчастий м’яз.",
+              "paragraphs": [
+                "Сімнадцятий м’яз. Гребінчастий м’яз.",
+                "Musculus pectineus. Der Kammmuskel.",
+                "Початок. Від гребеня лобкової кістки.",
+                "Ursprung: Pecten ossis pubis.",
+                "Прикріплення. До гребінчастої лінії стегнової кістки.",
+                "Ansatz: Linea pectinea femoris.",
+                "Функція. Приводить стегно і згинає його в кульшовому суглобі.",
+                "Funktion: Adduktion und Flexion der Hüfte.",
+                "Іннервація. Стегновий нерв, другий і третій поперекові. Іноді ще затульний нерв.",
+                "Innervation: Nervus femoralis, L zwei bis L drei, gelegentlich Nervus obturatorius.",
+                "На схемі вигляд спереду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/17_pectineus.mp3"
+            },
+            {
+              "id": "18_adductor_longus",
+              "heading": "Довгий привідний м’яз.",
+              "paragraphs": [
+                "Вісімнадцятий м’яз. Довгий привідний м’яз.",
+                "Musculus adductor longus. Der lange Adduktor.",
+                "Початок. Від тіла лобкової кістки.",
+                "Ursprung: Corpus ossis pubis.",
+                "Прикріплення. До середньої третини медіальної губи шорсткої лінії.",
+                "Ansatz: das mittlere Drittel des Labium mediale der Linea aspera.",
+                "Функція. Приводить стегно і допомагає його згинанню.",
+                "Funktion: Adduktion. Er unterstützt die Flexion der Hüfte.",
+                "Іннервація. Затульний нерв, від другого до четвертого поперекового.",
+                "Innervation: Nervus obturatorius, von L zwei bis L vier.",
+                "На схемі вигляд спереду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/18_adductor_longus.mp3"
+            },
+            {
+              "id": "19_adductor_brevis",
+              "heading": "Короткий привідний м’яз.",
+              "paragraphs": [
+                "Дев’ятнадцятий м’яз. Короткий привідний м’яз.",
+                "Musculus adductor brevis. Der kurze Adduktor.",
+                "Початок. Від тіла і нижньої гілки лобкової кістки.",
+                "Ursprung: Corpus und Ramus inferior ossis pubis.",
+                "Прикріплення. До гребінчастої лінії і до проксимальної ділянки шорсткої лінії.",
+                "Ansatz: Linea pectinea und der proximale Abschnitt der Linea aspera.",
+                "Функція. Приводить стегно і допомагає згинанню в кульшовому суглобі.",
+                "Funktion: Adduktion. Er unterstützt die Hüftflexion.",
+                "Іннервація. Затульний нерв, від другого до четвертого поперекового.",
+                "Innervation: Nervus obturatorius, von L zwei bis L vier.",
+                "На схемі вигляд спереду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/19_adductor_brevis.mp3"
+            },
+            {
+              "id": "20_adductor_magnus",
+              "heading": "Великий привідний м’яз.",
+              "paragraphs": [
+                "Двадцятий м’яз. Великий привідний м’яз.",
+                "Musculus adductor magnus. Der große Adduktor.",
+                "Початок. Від нижньої гілки лобкової кістки, від гілки сідничної кістки і від сідничного горба.",
+                "Ursprung: Ramus inferior ossis pubis, Ramus ossis ischii und Tuber ischiadicum.",
+                "Прикріплення. До шорсткої лінії, до медіальної надвиросткової лінії і до привідного горбка.",
+                "Ansatz: Linea aspera, Linea supracondylaris medialis und Tuberculum adductorium.",
+                "Функція. Приводить стегно. Задня частина його розгинає, передня допомагає згинанню.",
+                "Funktion: Adduktion. Der hintere Anteil macht Extension, der vordere unterstützt die Flexion.",
+                "Іннервація. Затульний нерв, від другого до четвертого поперекового. І великогомілкова частина сідничного нерва, четвертий поперековий.",
+                "Innervation: Nervus obturatorius, von L zwei bis L vier. Der tibiale Anteil des Nervus ischiadicus, L vier.",
+                "На схемі вигляд ззаду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/20_adductor_magnus.mp3"
+            },
+            {
+              "id": "21_gracilis",
+              "heading": "Тонкий м’яз.",
+              "paragraphs": [
+                "Двадцять перший м’яз. Тонкий м’яз.",
+                "Musculus gracilis. Der schlanke Muskel.",
+                "Початок. Від тіла і нижньої гілки лобкової кістки.",
+                "Ursprung: Corpus und Ramus inferior ossis pubis.",
+                "Прикріплення. До поверхневої гусячої лапки, на медіальній великогомілковій кістці.",
+                "Ansatz: Pes anserinus superficialis, an der medialen Tibia.",
+                "Функція. У кульшовому суглобі приводить стегно. У колінному згинає гомілку і повертає її досередини.",
+                "Funktion: Adduktion in der Hüfte. Im Knie Flexion und Innenrotation.",
+                "Іннервація. Затульний нерв, другий і третій поперекові.",
+                "Innervation: Nervus obturatorius, L zwei und L drei.",
+                "На схемі вигляд спереду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/21_gracilis.mp3"
+            },
+            {
+              "id": "22_piriformis",
+              "heading": "Грушоподібний м’яз.",
+              "paragraphs": [
+                "Двадцять другий м’яз. Грушоподібний м’яз.",
+                "Musculus piriformis. Der birnenförmige Muskel.",
+                "Початок. Від тазової поверхні крижів.",
+                "Ursprung: die Facies pelvica des Os sacrum.",
+                "Прикріплення. До верхнього краю великого вертлюга.",
+                "Ansatz: der Oberrand des Trochanter major.",
+                "Функція. Коли стегно розігнуте, повертає його назовні. Коли зігнуте, відводить.",
+                "Funktion: Außenrotation bei gestreckter Hüfte. Abduktion bei gebeugter Hüfte.",
+                "Іннервація. Прямі гілки крижового сплетення, перший і другий крижові.",
+                "Innervation: direkte Äste des Plexus sacralis, von S eins bis S zwei.",
+                "На схемі вигляд ззаду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/22_piriformis.mp3"
+            },
+            {
+              "id": "23_obturatorius_internus",
+              "heading": "Внутрішній затульний м’яз.",
+              "paragraphs": [
+                "Двадцять третій м’яз. Внутрішній затульний м’яз.",
+                "Musculus obturatorius internus. Der innere Hüftlochmuskel.",
+                "Початок. Від внутрішнього боку затульної перетинки і від кісткового краю.",
+                "Ursprung: die Innenseite der Membrana obturatoria und der knöcherne Rand.",
+                "Прикріплення. До медіальної поверхні великого вертлюга.",
+                "Ansatz: die Medialfläche des Trochanter major.",
+                "Функція. Повертає стегно назовні. Коли стегно зігнуте, ще й відводить його.",
+                "Funktion: Außenrotation, und Abduktion bei gebeugter Hüfte.",
+                "Іннервація. Нерв внутрішнього затульного м’яза, від п’ятого поперекового до другого крижового.",
+                "Innervation: Nervus obturatorius internus, von L fünf bis S zwei.",
+                "На схемі вигляд ззаду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/23_obturatorius_internus.mp3"
+            },
+            {
+              "id": "24_obturatorius_externus",
+              "heading": "Зовнішній затульний м’яз.",
+              "paragraphs": [
+                "Двадцять четвертий м’яз. Зовнішній затульний м’яз.",
+                "Musculus obturatorius externus. Der äußere Hüftlochmuskel.",
+                "Початок. Від зовнішнього боку затульної перетинки і від кісткового краю.",
+                "Ursprung: die Außenseite der Membrana obturatoria und der knöcherne Rand.",
+                "Прикріплення. До вертлюгової ямки.",
+                "Ansatz: Fossa trochanterica.",
+                "Функція. Повертає стегно назовні і стабілізує кульшовий суглоб.",
+                "Funktion: Außenrotation. Er stabilisiert das Hüftgelenk.",
+                "Іннервація. Затульний нерв, третій і четвертий поперекові.",
+                "Innervation: Nervus obturatorius, L drei und L vier.",
+                "На схемі вигляд ззаду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/24_obturatorius_externus.mp3"
+            },
+            {
+              "id": "25_gemellus_superior",
+              "heading": "Верхній близнюковий м’яз.",
+              "paragraphs": [
+                "Двадцять п’ятий м’яз. Верхній близнюковий м’яз.",
+                "Musculus gemellus superior. Der obere Zwillingsmuskel.",
+                "Початок. Від сідничної ості.",
+                "Ursprung: Spina ischiadica.",
+                "Прикріплення. Разом із сухожилком внутрішнього затульного м’яза, до медіальної поверхні великого вертлюга.",
+                "Ansatz: mit der Sehne des Musculus obturatorius internus zur Medialfläche des Trochanter major.",
+                "Функція. Повертає стегно назовні. Коли стегно зігнуте, ще й відводить його.",
+                "Funktion: Außenrotation, und Abduktion bei gebeugter Hüfte.",
+                "Іннервація. Нерв внутрішнього затульного м’яза, від п’ятого поперекового до другого крижового.",
+                "Innervation: Nervus obturatorius internus, von L fünf bis S zwei.",
+                "На схемі вигляд ззаду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/25_gemellus_superior.mp3"
+            },
+            {
+              "id": "26_gemellus_inferior",
+              "heading": "Нижній близнюковий м’яз.",
+              "paragraphs": [
+                "Двадцять шостий м’яз. Нижній близнюковий м’яз.",
+                "Musculus gemellus inferior. Der untere Zwillingsmuskel.",
+                "Початок. Від сідничного горба.",
+                "Ursprung: Tuber ischiadicum.",
+                "Прикріплення. Разом із сухожилком внутрішнього затульного м’яза, до медіальної поверхні великого вертлюга.",
+                "Ansatz: mit der Sehne des Musculus obturatorius internus zur Medialfläche des Trochanter major.",
+                "Функція. Повертає стегно назовні. Коли стегно зігнуте, ще й відводить його.",
+                "Funktion: Außenrotation, und Abduktion bei gebeugter Hüfte.",
+                "Іннервація. Нерв квадратного м’яза стегна, від четвертого поперекового до першого крижового.",
+                "Innervation: Nervus quadratus femoris, von L vier bis S eins.",
+                "На схемі вигляд ззаду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/26_gemellus_inferior.mp3"
+            },
+            {
+              "id": "27_quadratus_femoris",
+              "heading": "Квадратний м’яз стегна.",
+              "paragraphs": [
+                "Двадцять сьомий м’яз. Квадратний м’яз стегна.",
+                "Musculus quadratus femoris. Der viereckige Oberschenkelmuskel.",
+                "Початок. Від бічного краю сідничного горба.",
+                "Ursprung: der laterale Rand des Tuber ischiadicum.",
+                "Прикріплення. До квадратного горбка на міжвертлюговому гребені.",
+                "Ansatz: Tuberculum quadratum der Crista intertrochanterica.",
+                "Функція. Повертає стегно назовні і допомагає приведенню.",
+                "Funktion: Außenrotation. Er unterstützt die Adduktion.",
+                "Іннервація. Нерв квадратного м’яза стегна, від четвертого поперекового до першого крижового.",
+                "Innervation: Nervus quadratus femoris, von L vier bis S eins.",
+                "На схемі вигляд ззаду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/27_quadratus_femoris.mp3"
+            },
+            {
+              "id": "28_iliocapsularis",
+              "heading": "М’яз капсули кульшового суглоба.",
+              "paragraphs": [
+                "Двадцять восьмий м’яз. М’яз капсули кульшового суглоба.",
+                "Musculus iliocapsularis. Der Hüftkapselmuskel.",
+                "Початок. Від передньої нижньої клубової ості і від передньої капсули кульшового суглоба.",
+                "Ursprung: Spina iliaca anterior inferior und die vordere Hüftgelenkkapsel.",
+                "Прикріплення. До стегнової кістки, дистальніше від малого вертлюга.",
+                "Ansatz: Femur, distal des Trochanter minor.",
+                "Функція. Допомагає згинанню і стабілізує передню суглобову капсулу.",
+                "Funktion: Er unterstützt die Flexion und stabilisiert die vordere Gelenkkapsel.",
+                "Іннервація. Стегновий нерв.",
+                "Innervation: Nervus femoralis.",
+                "На схемі вигляд спереду. Червоним позначено цей м’яз, масштаб навчальний."
+              ],
+              "audio": "001-hueftmuskeln/попередня/28_iliocapsularis.mp3"
+            }
+          ]
+        },
+        {
+          "id": "німецька",
+          "label": "Німецька",
+          "note": "Повністю німецькою",
+          "tracks": [
+            {
+              "id": "01_iliopsoas",
+              "heading": "Musculus iliopsoas, der Hüftbeuger.",
+              "paragraphs": [
+                "Erster Muskel. Musculus iliopsoas, der Hüftbeuger.",
+                "Der Ursprung. Ein Teil kommt aus der Fossa iliaca. Der andere Teil, der Musculus psoas major, kommt vom zwölften Brustwirbel bis zum fünften Lendenwirbel.",
+                "Der Ansatz. Beide Teile setzen am Trochanter minor an.",
+                "Die Funktion. Er beugt die Hüfte und unterstützt die Außenrotation.",
+                "Die Innervation. Der Musculus iliacus bekommt den Nervus femoralis. Der Musculus psoas major bekommt direkte Äste von L eins bis L drei.",
+                "Auf der Karte sieht man beide zusammen, auf der gemeinsamen Abbildung der tiefen Hüftbeuger."
+              ],
+              "audio": "001-hueftmuskeln/німецька/01_iliopsoas.mp3"
+            },
+            {
+              "id": "02_iliacus",
+              "heading": "Musculus iliacus, der Darmbeinmuskel.",
+              "paragraphs": [
+                "Zweiter Muskel. Musculus iliacus, der Darmbeinmuskel.",
+                "Der Ursprung. Er beginnt in der Fossa iliaca.",
+                "Der Ansatz. Er setzt am Trochanter minor an.",
+                "Die Funktion. Er beugt die Hüfte und unterstützt die Außenrotation.",
+                "Die Innervation. Sie kommt vom Nervus femoralis, von L zwei bis L vier.",
+                "Auch er steht auf der gemeinsamen Abbildung der tiefen Hüftbeuger."
+              ],
+              "audio": "001-hueftmuskeln/німецька/02_iliacus.mp3"
+            },
+            {
+              "id": "03_psoas_major",
+              "heading": "Musculus psoas major, der große Lendenmuskel.",
+              "paragraphs": [
+                "Dritter Muskel. Musculus psoas major, der große Lendenmuskel.",
+                "Der Ursprung. Er kommt von den Wirbelkörpern und Bandscheiben, vom zwölften Brustwirbel bis zum fünften Lendenwirbel, und von den Querfortsätzen von L eins bis L fünf.",
+                "Der Ansatz. Er setzt am Trochanter minor an.",
+                "Die Funktion. Er beugt die Hüfte. Bei einseitiger Kontraktion neigt er die Lendenwirbelsäule zur Seite.",
+                "Die Innervation. Direkte Äste des Plexus lumbalis, von L eins bis L drei.",
+                "Auch dieser Muskel steht auf der gemeinsamen Abbildung der tiefen Hüftbeuger."
+              ],
+              "audio": "001-hueftmuskeln/німецька/03_psoas_major.mp3"
+            },
+            {
+              "id": "04_psoas_minor",
+              "heading": "Musculus psoas minor, der kleine Lendenmuskel.",
+              "paragraphs": [
+                "Vierter Muskel. Musculus psoas minor, der kleine Lendenmuskel.",
+                "Der Ursprung. Er kommt von den Wirbelkörpern des zwölften Brustwirbels und des ersten Lendenwirbels, und von der Bandscheibe dazwischen.",
+                "Der Ansatz. Er setzt an der Eminentia iliopubica und an der Fascia iliaca an.",
+                "Die Funktion. Er beugt den Rumpf nur schwach und spannt die Fascia iliaca. Ein direkter Hüftmuskel ist er nicht.",
+                "Die Innervation. Nervus spinalis L eins."
+              ],
+              "audio": "001-hueftmuskeln/німецька/04_psoas_minor.mp3"
+            },
+            {
+              "id": "05_sartorius",
+              "heading": "Musculus sartorius, der Schneidermuskel.",
+              "paragraphs": [
+                "Fünfter Muskel. Musculus sartorius, der Schneidermuskel.",
+                "Der Ursprung. Er beginnt an der Spina iliaca anterior superior.",
+                "Der Ansatz. Er setzt am Pes anserinus superficialis an, an der medialen Tibia.",
+                "Die Funktion. Im Hüftgelenk: Flexion, Abduktion und Außenrotation. Im Kniegelenk: Flexion und Innenrotation.",
+                "Die Innervation. Sie kommt vom Nervus femoralis, L zwei und L drei."
+              ],
+              "audio": "001-hueftmuskeln/німецька/05_sartorius.mp3"
+            },
+            {
+              "id": "06_tensor_fasciae_latae",
+              "heading": "Musculus tensor fasciae latae, der Schenkelbindenspanner.",
+              "paragraphs": [
+                "Sechster Muskel. Musculus tensor fasciae latae, der Schenkelbindenspanner.",
+                "Der Ursprung. Er beginnt an der Spina iliaca anterior superior und am vorderen Teil der Crista iliaca.",
+                "Der Ansatz. Er läuft über den Tractus iliotibialis bis zum Tuberculum Gerdy.",
+                "Die Funktion. Flexion, Abduktion und Innenrotation der Hüfte. Dazu stabilisiert er das Kniegelenk.",
+                "Die Innervation. Sie kommt vom Nervus gluteus superior, von L vier bis S eins."
+              ],
+              "audio": "001-hueftmuskeln/німецька/06_tensor_fasciae_latae.mp3"
+            },
+            {
+              "id": "07_rectus_femoris",
+              "heading": "Musculus rectus femoris, der gerade Oberschenkelmuskel.",
+              "paragraphs": [
+                "Siebter Muskel. Musculus rectus femoris, der gerade Oberschenkelmuskel.",
+                "Der Ursprung. Er beginnt an der Spina iliaca anterior inferior und am oberen Pfannenrand.",
+                "Der Ansatz. Er läuft über die Patella und das Ligamentum patellae zur Tuberositas tibiae.",
+                "Die Funktion. Im Hüftgelenk Flexion, im Kniegelenk Extension.",
+                "Die Innervation. Sie kommt vom Nervus femoralis, von L zwei bis L vier."
+              ],
+              "audio": "001-hueftmuskeln/німецька/07_rectus_femoris.mp3"
+            },
+            {
+              "id": "08_vastus_medialis",
+              "heading": "Musculus vastus medialis, der innere breite Oberschenkelmuskel.",
+              "paragraphs": [
+                "Achter Muskel. Musculus vastus medialis, der innere breite Oberschenkelmuskel.",
+                "Der Ursprung. Er beginnt am Labium mediale der Linea aspera und an der Linea intertrochanterica.",
+                "Der Ansatz. Er setzt an der Patella an und läuft über das Ligamentum patellae zur Tuberositas tibiae.",
+                "Die Funktion. Extension im Knie, und er stabilisiert die Patella nach medial. Eine Hüftflexion macht er nicht.",
+                "Die Innervation. Sie kommt vom Nervus femoralis, von L zwei bis L vier."
+              ],
+              "audio": "001-hueftmuskeln/німецька/08_vastus_medialis.mp3"
+            },
+            {
+              "id": "09_vastus_lateralis",
+              "heading": "Musculus vastus lateralis, der äußere breite Oberschenkelmuskel.",
+              "paragraphs": [
+                "Neunter Muskel. Musculus vastus lateralis, der äußere breite Oberschenkelmuskel.",
+                "Der Ursprung. Er beginnt am Trochanter major und am Labium laterale der Linea aspera.",
+                "Der Ansatz. Er setzt an der Patella an und läuft über das Ligamentum patellae zur Tuberositas tibiae.",
+                "Die Funktion. Extension im Knie. Eine Hüftflexion macht er nicht.",
+                "Die Innervation. Sie kommt vom Nervus femoralis, von L zwei bis L vier."
+              ],
+              "audio": "001-hueftmuskeln/німецька/09_vastus_lateralis.mp3"
+            },
+            {
+              "id": "10_vastus_intermedius",
+              "heading": "Musculus vastus intermedius, der mittlere breite Oberschenkelmuskel.",
+              "paragraphs": [
+                "Zehnter Muskel. Musculus vastus intermedius, der mittlere breite Oberschenkelmuskel.",
+                "Der Ursprung. Er beginnt an der vorderen und lateralen Fläche des Femurschafts.",
+                "Der Ansatz. Er setzt an der Patella an und läuft über das Ligamentum patellae zur Tuberositas tibiae.",
+                "Die Funktion. Extension im Knie. Eine Hüftflexion macht er nicht.",
+                "Die Innervation. Sie kommt vom Nervus femoralis, von L zwei bis L vier."
+              ],
+              "audio": "001-hueftmuskeln/німецька/10_vastus_intermedius.mp3"
+            },
+            {
+              "id": "11_gluteus_medius",
+              "heading": "Musculus gluteus medius, der mittlere Gesäßmuskel.",
+              "paragraphs": [
+                "Elfter Muskel. Musculus gluteus medius, der mittlere Gesäßmuskel.",
+                "Der Ursprung. Er beginnt an der Facies glutea, zwischen der Linea glutea anterior und der Linea glutea posterior.",
+                "Der Ansatz. Er setzt an der lateralen Fläche des Trochanter major an.",
+                "Die Funktion. Abduktion und Stabilisierung des Beckens. Vorne Flexion und Innenrotation, hinten Extension und Außenrotation.",
+                "Die Innervation. Sie kommt vom Nervus gluteus superior, von L vier bis S eins."
+              ],
+              "audio": "001-hueftmuskeln/німецька/11_gluteus_medius.mp3"
+            },
+            {
+              "id": "12_biceps_femoris",
+              "heading": "Musculus biceps femoris, der zweiköpfige Oberschenkelmuskel.",
+              "paragraphs": [
+                "Zwölfter Muskel. Musculus biceps femoris, der zweiköpfige Oberschenkelmuskel.",
+                "Der Ursprung. Das Caput longum kommt vom Tuber ischiadicum. Das Caput breve kommt vom Labium laterale der Linea aspera.",
+                "Der Ansatz. Er setzt am Caput fibulae an.",
+                "Die Funktion. Die Hüfte streckt nur das lange Caput. Im Knie Flexion, und bei gebeugtem Knie Außenrotation.",
+                "Die Innervation. Nervus ischiadicus: der tibiale Anteil für das lange Caput, der fibulare Anteil für das kurze Caput, von L fünf bis S zwei.",
+                "Die Zeichnung zeigt die Rückansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/12_biceps_femoris.mp3"
+            },
+            {
+              "id": "13_semitendinosus",
+              "heading": "Musculus semitendinosus, der Halbsehnenmuskel.",
+              "paragraphs": [
+                "Dreizehnter Muskel. Musculus semitendinosus, der Halbsehnenmuskel.",
+                "Der Ursprung. Er beginnt am Tuber ischiadicum.",
+                "Der Ansatz. Er setzt am Pes anserinus superficialis an, an der medialen Tibia.",
+                "Die Funktion. Extension in der Hüfte. Im Knie Flexion, und bei gebeugtem Knie Innenrotation.",
+                "Die Innervation. Der tibiale Anteil des Nervus ischiadicus, von L fünf bis S zwei.",
+                "Die Zeichnung zeigt die Rückansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/13_semitendinosus.mp3"
+            },
+            {
+              "id": "14_semimembranosus",
+              "heading": "Musculus semimembranosus, der Plattsehnenmuskel.",
+              "paragraphs": [
+                "Vierzehnter Muskel. Musculus semimembranosus, der Plattsehnenmuskel.",
+                "Der Ursprung. Er beginnt am Tuber ischiadicum.",
+                "Der Ansatz. Er setzt am Condylus medialis tibiae an, auf der Rückseite.",
+                "Die Funktion. Extension in der Hüfte. Im Knie Flexion, und bei gebeugtem Knie Innenrotation.",
+                "Die Innervation. Der tibiale Anteil des Nervus ischiadicus, von L fünf bis S zwei.",
+                "Die Zeichnung zeigt die Rückansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/14_semimembranosus.mp3"
+            },
+            {
+              "id": "15_gluteus_maximus",
+              "heading": "Musculus gluteus maximus, der große Gesäßmuskel.",
+              "paragraphs": [
+                "Fünfzehnter Muskel. Musculus gluteus maximus, der große Gesäßmuskel.",
+                "Der Ursprung. Er kommt vom Os ilium, dorsal der Linea glutea posterior, vom Os sacrum, vom Os coccygis und vom Ligamentum sacrotuberale.",
+                "Der Ansatz. Er setzt am Tractus iliotibialis und an der Tuberositas glutea an.",
+                "Die Funktion. Extension und Außenrotation. Die oberen Fasern machen Abduktion, die unteren Adduktion.",
+                "Die Innervation. Sie kommt vom Nervus gluteus inferior, von L fünf bis S zwei.",
+                "Die Zeichnung zeigt die Rückansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/15_gluteus_maximus.mp3"
+            },
+            {
+              "id": "16_gluteus_minimus",
+              "heading": "Musculus gluteus minimus, der kleine Gesäßmuskel.",
+              "paragraphs": [
+                "Sechzehnter Muskel. Musculus gluteus minimus, der kleine Gesäßmuskel.",
+                "Der Ursprung. Er beginnt an der Facies glutea, zwischen der Linea glutea anterior und der Linea glutea inferior.",
+                "Der Ansatz. Er setzt an der Vorderfläche des Trochanter major an.",
+                "Die Funktion. Abduktion und Innenrotation. Er stabilisiert das Becken.",
+                "Die Innervation. Sie kommt vom Nervus gluteus superior, von L vier bis S eins.",
+                "Die Zeichnung zeigt ihn von der Seite. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/16_gluteus_minimus.mp3"
+            },
+            {
+              "id": "17_pectineus",
+              "heading": "Musculus pectineus, der Kammmuskel.",
+              "paragraphs": [
+                "Siebzehnter Muskel. Musculus pectineus, der Kammmuskel.",
+                "Der Ursprung. Er beginnt am Pecten ossis pubis.",
+                "Der Ansatz. Er setzt an der Linea pectinea femoris an.",
+                "Die Funktion. Adduktion und Flexion der Hüfte.",
+                "Die Innervation. Nervus femoralis, L zwei bis L drei, gelegentlich auch der Nervus obturatorius.",
+                "Die Zeichnung zeigt die Vorderansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/17_pectineus.mp3"
+            },
+            {
+              "id": "18_adductor_longus",
+              "heading": "Musculus adductor longus, der lange Adduktor.",
+              "paragraphs": [
+                "Achtzehnter Muskel. Musculus adductor longus, der lange Adduktor.",
+                "Der Ursprung. Er beginnt am Corpus ossis pubis.",
+                "Der Ansatz. Er setzt am mittleren Drittel des Labium mediale der Linea aspera an.",
+                "Die Funktion. Adduktion, und er unterstützt die Flexion der Hüfte.",
+                "Die Innervation. Sie kommt vom Nervus obturatorius, von L zwei bis L vier.",
+                "Die Zeichnung zeigt die Vorderansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/18_adductor_longus.mp3"
+            },
+            {
+              "id": "19_adductor_brevis",
+              "heading": "Musculus adductor brevis, der kurze Adduktor.",
+              "paragraphs": [
+                "Neunzehnter Muskel. Musculus adductor brevis, der kurze Adduktor.",
+                "Der Ursprung. Er beginnt am Corpus und am Ramus inferior ossis pubis.",
+                "Der Ansatz. Er setzt an der Linea pectinea und am proximalen Abschnitt der Linea aspera an.",
+                "Die Funktion. Adduktion, und er unterstützt die Hüftflexion.",
+                "Die Innervation. Sie kommt vom Nervus obturatorius, von L zwei bis L vier.",
+                "Die Zeichnung zeigt die Vorderansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/19_adductor_brevis.mp3"
+            },
+            {
+              "id": "20_adductor_magnus",
+              "heading": "Musculus adductor magnus, der große Adduktor.",
+              "paragraphs": [
+                "Zwanzigster Muskel. Musculus adductor magnus, der große Adduktor.",
+                "Der Ursprung. Er kommt vom Ramus inferior ossis pubis, vom Ramus ossis ischii und vom Tuber ischiadicum.",
+                "Der Ansatz. Er setzt an der Linea aspera, an der Linea supracondylaris medialis und am Tuberculum adductorium an.",
+                "Die Funktion. Adduktion. Der hintere Anteil macht Extension, der vordere unterstützt die Flexion.",
+                "Die Innervation. Nervus obturatorius, von L zwei bis L vier, und der tibiale Anteil des Nervus ischiadicus, L vier.",
+                "Die Zeichnung zeigt die Rückansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/20_adductor_magnus.mp3"
+            },
+            {
+              "id": "21_gracilis",
+              "heading": "Musculus gracilis, der schlanke Muskel.",
+              "paragraphs": [
+                "Einundzwanzigster Muskel. Musculus gracilis, der schlanke Muskel.",
+                "Der Ursprung. Er beginnt am Corpus und am Ramus inferior ossis pubis.",
+                "Der Ansatz. Er setzt am Pes anserinus superficialis an, an der medialen Tibia.",
+                "Die Funktion. In der Hüfte Adduktion. Im Knie Flexion und Innenrotation.",
+                "Die Innervation. Sie kommt vom Nervus obturatorius, L zwei und L drei.",
+                "Die Zeichnung zeigt die Vorderansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/21_gracilis.mp3"
+            },
+            {
+              "id": "22_piriformis",
+              "heading": "Musculus piriformis, der birnenförmige Muskel.",
+              "paragraphs": [
+                "Zweiundzwanzigster Muskel. Musculus piriformis, der birnenförmige Muskel.",
+                "Der Ursprung. Er beginnt an der Facies pelvica des Os sacrum.",
+                "Der Ansatz. Er setzt am oberen Rand des Trochanter major an.",
+                "Die Funktion. Außenrotation bei gestreckter Hüfte, Abduktion bei gebeugter Hüfte.",
+                "Die Innervation. Direkte Äste des Plexus sacralis, von S eins bis S zwei.",
+                "Die Zeichnung zeigt die Rückansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/22_piriformis.mp3"
+            },
+            {
+              "id": "23_obturatorius_internus",
+              "heading": "Musculus obturatorius internus, der innere Hüftlochmuskel.",
+              "paragraphs": [
+                "Dreiundzwanzigster Muskel. Musculus obturatorius internus, der innere Hüftlochmuskel.",
+                "Der Ursprung. Er beginnt an der Innenseite der Membrana obturatoria und am knöchernen Rand.",
+                "Der Ansatz. Er setzt an der Medialfläche des Trochanter major an.",
+                "Die Funktion. Außenrotation, und Abduktion bei gebeugter Hüfte.",
+                "Die Innervation. Sie kommt vom Nervus obturatorius internus, von L fünf bis S zwei.",
+                "Die Zeichnung zeigt die Rückansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/23_obturatorius_internus.mp3"
+            },
+            {
+              "id": "24_obturatorius_externus",
+              "heading": "Musculus obturatorius externus, der äußere Hüftlochmuskel.",
+              "paragraphs": [
+                "Vierundzwanzigster Muskel. Musculus obturatorius externus, der äußere Hüftlochmuskel.",
+                "Der Ursprung. Er beginnt an der Außenseite der Membrana obturatoria und am knöchernen Rand.",
+                "Der Ansatz. Er setzt in der Fossa trochanterica an.",
+                "Die Funktion. Außenrotation, und er stabilisiert das Hüftgelenk.",
+                "Die Innervation. Sie kommt vom Nervus obturatorius, L drei und L vier.",
+                "Die Zeichnung zeigt die Rückansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/24_obturatorius_externus.mp3"
+            },
+            {
+              "id": "25_gemellus_superior",
+              "heading": "Musculus gemellus superior, der obere Zwillingsmuskel.",
+              "paragraphs": [
+                "Fünfundzwanzigster Muskel. Musculus gemellus superior, der obere Zwillingsmuskel.",
+                "Der Ursprung. Er beginnt an der Spina ischiadica.",
+                "Der Ansatz. Er läuft mit der Sehne des Musculus obturatorius internus zur Medialfläche des Trochanter major.",
+                "Die Funktion. Außenrotation, und Abduktion bei gebeugter Hüfte.",
+                "Die Innervation. Sie kommt vom Nervus obturatorius internus, von L fünf bis S zwei.",
+                "Die Zeichnung zeigt die Rückansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/25_gemellus_superior.mp3"
+            },
+            {
+              "id": "26_gemellus_inferior",
+              "heading": "Musculus gemellus inferior, der untere Zwillingsmuskel.",
+              "paragraphs": [
+                "Sechsundzwanzigster Muskel. Musculus gemellus inferior, der untere Zwillingsmuskel.",
+                "Der Ursprung. Er beginnt am Tuber ischiadicum.",
+                "Der Ansatz. Er läuft mit der Sehne des Musculus obturatorius internus zur Medialfläche des Trochanter major.",
+                "Die Funktion. Außenrotation, und Abduktion bei gebeugter Hüfte.",
+                "Die Innervation. Sie kommt vom Nervus quadratus femoris, von L vier bis S eins.",
+                "Die Zeichnung zeigt die Rückansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/26_gemellus_inferior.mp3"
+            },
+            {
+              "id": "27_quadratus_femoris",
+              "heading": "Musculus quadratus femoris, der viereckige Oberschenkelmuskel.",
+              "paragraphs": [
+                "Siebenundzwanzigster Muskel. Musculus quadratus femoris, der viereckige Oberschenkelmuskel.",
+                "Der Ursprung. Er beginnt am lateralen Rand des Tuber ischiadicum.",
+                "Der Ansatz. Er setzt am Tuberculum quadratum der Crista intertrochanterica an.",
+                "Die Funktion. Außenrotation, und er unterstützt die Adduktion.",
+                "Die Innervation. Sie kommt vom Nervus quadratus femoris, von L vier bis S eins.",
+                "Die Zeichnung zeigt die Rückansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/27_quadratus_femoris.mp3"
+            },
+            {
+              "id": "28_iliocapsularis",
+              "heading": "Musculus iliocapsularis, der Hüftkapselmuskel.",
+              "paragraphs": [
+                "Achtundzwanzigster Muskel. Musculus iliocapsularis, der Hüftkapselmuskel.",
+                "Der Ursprung. Er beginnt an der Spina iliaca anterior inferior und an der vorderen Hüftgelenkkapsel.",
+                "Der Ansatz. Er setzt am Femur an, distal vom Trochanter minor.",
+                "Die Funktion. Er unterstützt die Flexion und stabilisiert die vordere Gelenkkapsel.",
+                "Die Innervation. Sie kommt vom Nervus femoralis.",
+                "Die Zeichnung zeigt die Vorderansicht. Rot markiert ist dieser Muskel. Es ist ein Lernschema, nicht maßstabgetreu."
+              ],
+              "audio": "001-hueftmuskeln/німецька/28_iliocapsularis.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
